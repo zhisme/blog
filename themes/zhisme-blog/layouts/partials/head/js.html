@@ -10,3 +10,14 @@
     {{- end }}
   {{- end }}
 {{- end }}
+{{/* Christmas effects - remove after holidays */}}
+{{- with resources.Get "js/christmas.js" }}
+  {{- if eq hugo.Environment "development" }}
+    <script defer src="{{ .RelPermalink }}"></script>
+  {{- else }}
+    {{- $opts := dict "minify" true }}
+    {{- with . | js.Build $opts | fingerprint }}
+      <script defer src="{{ .RelPermalink }}" integrity="{{- .Data.Integrity }}" crossorigin="anonymous"></script>
+    {{- end }}
+  {{- end }}
+{{- end }}
