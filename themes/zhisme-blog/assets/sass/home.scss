@@ -809,6 +809,7 @@
     margin: 40px 0;
     padding: 40px;
     background: var(--bg-subtle);
+    font-family: 'NordwandMono', 'SpaceMono', ui-monospace, monospace;
     word-break: break-word;
     overflow-x: auto;
     @media(max-width: $mobile) {
