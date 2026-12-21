@@ -4,17 +4,17 @@ layout: cv
 type: tech-cv
 
 name: "Evgeny Zhdanov"
-headline: "Senior Software Engineer (Go, AI) | AI & Platform Engineering"
+headline: "AI / LLM Engineer · Senior Ruby on Rails Developer"
 email: "evdev34@gmail.com"
 photo: "/cv/profile.jpg"
 location: "Remote (GMT +3)"
-filename: "Zhdanov_Evgeny_Senior_Software_Engineer"
+filename: "Zhdanov_Evgeny_AI_LLM_Engineer"
 
-summary_short: "Senior Software Engineer with 10 years of professional experience. Go and Ruby/Rails core, AI infrastructure. Builds systems, ships them, leads the team."
+summary_short: "AI / LLM engineer and senior backend developer: LLM orchestration and AI code review at OpenTalon / Talooner (Go, MCP, AI security), senior Rails at Tokentech with LLM-assisted development. English C1, remote."
 
 about:
   - |
-    <strong>10 years of professional experience in Go and Ruby/Rails, last 2 as team lead</strong> — roughly 40% code, 60% architecture and coordination. Built payment processing integrations and HR automation platforms, and the teams around them. Currently <strong>founder and core maintainer of OpenTalon</strong> (github.com/opentalon), a production-grade open source AI orchestration platform in Go (Apache 2.0) for safe LLM integration into enterprise workflows — multi-provider routing (OpenAI / Anthropic / DeepSeek), prompt injection prevention, isolated gRPC plugin architecture, MCP integration — and co-author of <strong>Talon</strong>, a Prolog/Datalog-inspired logic programming language for expert systems with built-in ML primitives, writing its compiler in Go (lexer, parser, query planner, runtime). Also shipped <strong>Talooner</strong> (talooner.com), a commercial AI code review built on the same engine — in daily use at two companies, running inside their own infrastructure.
+    <strong>10 years of backend engineering; LLM infrastructure and AI engineering for the last two years.</strong> Founder and part-time maintainer of <strong>OpenTalon</strong> (github.com/opentalon), an open source LLM orchestration platform in Go (Apache 2.0) — multi-provider routing (OpenAI / Anthropic Claude / DeepSeek), prompt injection prevention, isolated gRPC plugin architecture, MCP integration — and co-author of <strong>Talon</strong>, a Prolog/Datalog-inspired logic language for expert systems, writing its compiler in Go. Shipped <strong>Talooner</strong> (talooner.com), a commercial AI code review on the same engine, running inside the infrastructure of two companies. Full-time since 2025 as a <strong>Senior Ruby on Rails Developer at Tokentech</strong>, using LLM-assisted development for legacy Rails modernization, test generation and code review across fintech and crypto exchange services. Before AI: payment gateways, PCI DSS, OWASP remediation, and a team of five as tech lead.
 
 links:
   - name: "Blog"
@@ -27,19 +27,23 @@ links:
     url: "https://github.com/zhisme"
 
 technical_skills:
-  - "Go"
-  - "Ruby / Rails"
   - "LLM orchestration / AI agents"
+  - "Multi-provider routing / evaluation"
+  - "Prompt engineering / LLM-assisted development"
   - "MCP (Model Context Protocol)"
-  - "gRPC / Protobuf"
-  - "Datalog / Datalevin"
-  - "JavaScript / TypeScript"
-  - "React"
+  - "Prompt injection prevention / AI security"
+  - "RAG / tool calling"
+  - "Go / gRPC / Protobuf"
+  - "Ruby / Ruby on Rails"
   - "PostgreSQL / MySQL"
-  - "Elasticsearch"
-  - "Kubernetes / Docker"
-  - "CI/CD (GitHub Actions)"
-  - "AWS"
+  - "RabbitMQ (AMQP) / Redis"
+  - "Kubernetes / OpenShift / Docker"
+  - "Helm / Argo CD / Tekton CI"
+  - "GitHub Actions / GitLab CI"
+  - "Prometheus / Grafana"
+  - "Datalog / Datalevin"
+  - "JavaScript / React / Ember.js"
+  - "Elixir"
 
 languages:
   - "Russian (Native)"

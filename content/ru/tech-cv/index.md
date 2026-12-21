@@ -5,17 +5,17 @@ type: tech-cv
 locale: ru
 
 name: "Евгений Жданов"
-headline: "Senior Software Engineer (Go, AI) | AI & Platform Engineering"
+headline: "AI / LLM инженер · Senior Ruby on Rails разработчик"
 email: "evdev34@gmail.com"
 photo: "/cv/profile.jpg"
-location: "Москва, Удалённо (GMT +3)"
-filename: "Zhdanov_Evgeny_Senior_Software_Engineer"
+location: "Удалённо (GMT +3)"
+filename: "Zhdanov_Evgeny_AI_LLM_Engineer"
 
-summary_short: "Senior Software Engineer с 10-летним опытом. Go и Ruby/Rails — основной стек, AI-инфраструктура. Строит системы, запускает их, руководит командой."
+summary_short: "AI / LLM инженер и senior backend-разработчик: LLM-оркестрация и AI-ревью кода в OpenTalon / Talooner (Go, MCP, AI-безопасность), Senior Rails в «Токентех» с LLM-ассистированной разработкой. Английский C1, удалённо."
 
 about:
   - |
-    <strong>10 лет профессионального опыта в Go и Ruby/Rails, последние 2 года — тимлид</strong> — примерно 40% код, 60% архитектура и координация. Создавал платёжные интеграции и HR-платформы, и команды вокруг них. Сейчас — <strong>основатель и core maintainer OpenTalon</strong> (github.com/opentalon), production-grade open source платформы AI-оркестрации на Go (Apache 2.0) для безопасной интеграции LLM в корпоративные процессы — multi-provider routing (OpenAI / Anthropic / DeepSeek), prompt injection prevention, изолированная gRPC-плагинная архитектура, интеграция через MCP — и соавтор <strong>Talon</strong>, языка логического программирования для экспертных систем (Prolog/Datalog-inspired) со встроенными ML-примитивами; пишу его компилятор на Go (Lexer, Parser, Query Planner, Runtime). Также выпустил <strong>Talooner</strong> (talooner.com) — коммерческое AI-ревью кода на том же движке, ежедневно используется в двух компаниях и работает в их инфраструктуре.
+    <strong>10 лет backend-разработки; последние два года — LLM-инфраструктура и AI-инженерия.</strong> Основатель и part-time мейнтейнер <strong>OpenTalon</strong> (github.com/opentalon) — open source платформы LLM-оркестрации на Go (Apache 2.0): multi-provider routing (OpenAI / Anthropic Claude / DeepSeek), prompt injection prevention, изолированная gRPC-плагинная архитектура, интеграция через MCP — и соавтор <strong>Talon</strong>, языка логического программирования для экспертных систем (Prolog/Datalog-inspired), компилятор которого пишу на Go. Выпустил <strong>Talooner</strong> (talooner.com) — коммерческое AI-ревью кода на том же движке, работающее в инфраструктуре двух компаний. С 2025 года full-time работаю <strong>Senior Ruby on Rails Developer в ООО «Токентех»</strong>, где использую LLM-ассистированную разработку для модернизации легаси на Rails, генерации тестов и code review в финтех- и биржевых сервисах. До AI: платёжные шлюзы, PCI DSS, OWASP remediation и команда из пяти человек как тимлид.
 
 links:
   - name: "Блог"
@@ -28,19 +28,23 @@ links:
     url: "https://github.com/zhisme"
 
 technical_skills:
-  - "Go"
-  - "Ruby / Rails"
   - "LLM-оркестрация / AI-агенты"
+  - "Multi-provider routing / оценка провайдеров"
+  - "Prompt engineering / LLM-ассистированная разработка"
   - "MCP (Model Context Protocol)"
-  - "gRPC / Protobuf"
-  - "Datalog / Datalevin"
-  - "JavaScript / TypeScript"
-  - "React"
+  - "Prompt injection prevention / AI-безопасность"
+  - "RAG / tool calling"
+  - "Go / gRPC / Protobuf"
+  - "Ruby / Ruby on Rails"
   - "PostgreSQL / MySQL"
-  - "Elasticsearch"
-  - "Kubernetes / Docker"
-  - "CI/CD (GitHub Actions)"
-  - "AWS"
+  - "RabbitMQ (AMQP) / Redis"
+  - "Kubernetes / OpenShift / Docker"
+  - "Helm / Argo CD / Tekton CI"
+  - "GitHub Actions / GitLab CI"
+  - "Prometheus / Grafana"
+  - "Datalog / Datalevin"
+  - "JavaScript / React / Ember.js"
+  - "Elixir"
 
 languages:
   - "Русский — родной"
